@@ -130,6 +130,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sai4u-dev/dsa-mastery/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/sai4u-dev/dsa-mastery/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/sai4u-dev/dsa-mastery/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3945-digit-frequency-score](https://github.com/sai4u-dev/dsa-mastery/tree/main/3945-digit-frequency-score/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -217,6 +218,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sai4u-dev/dsa-mastery/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3668-restore-finishing-order](https://github.com/sai4u-dev/dsa-mastery/tree/main/3668-restore-finishing-order/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/sai4u-dev/dsa-mastery/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [3945-digit-frequency-score](https://github.com/sai4u-dev/dsa-mastery/tree/main/3945-digit-frequency-score/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
