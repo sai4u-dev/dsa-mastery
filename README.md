@@ -76,6 +76,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sai4u-dev/dsa-mastery/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sai4u-dev/dsa-mastery/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sai4u-dev/dsa-mastery/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
+| [3925-concatenate-array-with-reverse](https://github.com/sai4u-dev/dsa-mastery/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/sai4u-dev/dsa-mastery/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/sai4u-dev/dsa-mastery/tree/main/LeetCode/Medium/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sai4u-dev/dsa-mastery/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -306,6 +307,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sai4u-dev/dsa-mastery/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/3360-stone-removal-game/) | Easy |
+| [3925-concatenate-array-with-reverse](https://github.com/sai4u-dev/dsa-mastery/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
