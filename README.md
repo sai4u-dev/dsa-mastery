@@ -76,6 +76,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [3668-restore-finishing-order](https://github.com/sai4u-dev/dsa-mastery/tree/main/3668-restore-finishing-order/) | Easy |
 | [3693-climbing-stairs-ii](https://github.com/sai4u-dev/dsa-mastery/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sai4u-dev/dsa-mastery/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3838-weighted-word-mapping](https://github.com/sai4u-dev/dsa-mastery/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sai4u-dev/dsa-mastery/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sai4u-dev/dsa-mastery/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3925-concatenate-array-with-reverse](https://github.com/sai4u-dev/dsa-mastery/tree/main/3925-concatenate-array-with-reverse/) | Easy |
@@ -103,6 +104,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [2942-find-words-containing-character](https://github.com/sai4u-dev/dsa-mastery/tree/main/2942-find-words-containing-character/) | Easy |
 | [3093-longest-common-suffix-queries](https://github.com/sai4u-dev/dsa-mastery/tree/master/3093-longest-common-suffix-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sai4u-dev/dsa-mastery/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3838-weighted-word-mapping](https://github.com/sai4u-dev/dsa-mastery/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sai4u-dev/dsa-mastery/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sai4u-dev/dsa-mastery/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Trie
@@ -315,6 +317,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sai4u-dev/dsa-mastery/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/3360-stone-removal-game/) | Easy |
+| [3838-weighted-word-mapping](https://github.com/sai4u-dev/dsa-mastery/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/sai4u-dev/dsa-mastery/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
