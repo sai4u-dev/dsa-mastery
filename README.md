@@ -57,6 +57,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1352-product-of-the-last-k-numbers](https://github.com/sai4u-dev/dsa-mastery/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/sai4u-dev/dsa-mastery/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sai4u-dev/dsa-mastery/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/sai4u-dev/dsa-mastery/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sai4u-dev/dsa-mastery/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sai4u-dev/dsa-mastery/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/sai4u-dev/dsa-mastery/tree/main/1882-process-tasks-using-servers/) | Medium |
@@ -125,6 +126,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sai4u-dev/dsa-mastery/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/sai4u-dev/dsa-mastery/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/sai4u-dev/dsa-mastery/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sai4u-dev/dsa-mastery/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2409-count-days-spent-together](https://github.com/sai4u-dev/dsa-mastery/tree/master/2409-count-days-spent-together) |
 | [2769-find-the-maximum-achievable-number](https://github.com/sai4u-dev/dsa-mastery/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
@@ -220,6 +222,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0706-design-hashmap](https://github.com/sai4u-dev/dsa-mastery/tree/main/0706-design-hashmap/) | Easy |
 | [0771-jewels-and-stones](https://github.com/sai4u-dev/dsa-mastery/tree/master/0771-jewels-and-stones) |
 | [1357-apply-discount-every-n-orders](https://github.com/sai4u-dev/dsa-mastery/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/sai4u-dev/dsa-mastery/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/sai4u-dev/dsa-mastery/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sai4u-dev/dsa-mastery/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sai4u-dev/dsa-mastery/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -310,6 +313,7 @@ Progress is tracked continuously as I solve and document new problems.
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/sai4u-dev/dsa-mastery/tree/main/0383-ransom-note/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/sai4u-dev/dsa-mastery/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/sai4u-dev/dsa-mastery/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
