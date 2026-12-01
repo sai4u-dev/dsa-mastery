@@ -100,6 +100,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0383-ransom-note](https://github.com/sai4u-dev/dsa-mastery/tree/main/0383-ransom-note/) | Easy |
 | [0392-is-subsequence](https://github.com/sai4u-dev/dsa-mastery/tree/main/0392-is-subsequence/) | Easy |
 | [0771-jewels-and-stones](https://github.com/sai4u-dev/dsa-mastery/tree/master/0771-jewels-and-stones) |
+| [1108-defanging-an-ip-address](https://github.com/sai4u-dev/dsa-mastery/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1221-split-a-string-in-balanced-strings](https://github.com/sai4u-dev/dsa-mastery/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sai4u-dev/dsa-mastery/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
