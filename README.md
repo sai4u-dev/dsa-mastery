@@ -62,6 +62,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sai4u-dev/dsa-mastery/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1720-decode-xored-array](https://github.com/sai4u-dev/dsa-mastery/tree/main/1720-decode-xored-array/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/sai4u-dev/dsa-mastery/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/sai4u-dev/dsa-mastery/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/sai4u-dev/dsa-mastery/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2942-find-words-containing-character](https://github.com/sai4u-dev/dsa-mastery/tree/main/2942-find-words-containing-character/) | Easy |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/sai4u-dev/dsa-mastery/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
@@ -256,6 +257,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0242-valid-anagram](https://github.com/sai4u-dev/dsa-mastery/tree/main/0242-valid-anagram/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sai4u-dev/dsa-mastery/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/sai4u-dev/dsa-mastery/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/sai4u-dev/dsa-mastery/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/sai4u-dev/dsa-mastery/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -302,6 +304,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0011-container-with-most-water](https://github.com/sai4u-dev/dsa-mastery/tree/main/0011-container-with-most-water/) | Medium |
 | [0135-candy](https://github.com/sai4u-dev/dsa-mastery/tree/master/0135-candy) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/sai4u-dev/dsa-mastery/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/sai4u-dev/dsa-mastery/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/sai4u-dev/dsa-mastery/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sai4u-dev/dsa-mastery/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -411,4 +414,8 @@ Progress is tracked continuously as I solve and document new problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/sai4u-dev/dsa-mastery/tree/main/1201-ugly-number-iii/) | Medium |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/sai4u-dev/dsa-mastery/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 <!---LeetCode Topics End-->
