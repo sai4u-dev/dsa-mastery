@@ -127,6 +127,7 @@ Progress is tracked continuously as I solve and document new problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/sai4u-dev/dsa-mastery/tree/main/0048-rotate-image/) | Medium |
+| [0062-unique-paths](https://github.com/sai4u-dev/dsa-mastery/tree/main/0062-unique-paths/) | Medium |
 | [0319-bulb-switcher](https://github.com/sai4u-dev/dsa-mastery/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sai4u-dev/dsa-mastery/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -181,6 +182,7 @@ Progress is tracked continuously as I solve and document new problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/sai4u-dev/dsa-mastery/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/sai4u-dev/dsa-mastery/tree/main/0062-unique-paths/) | Medium |
 | [0392-is-subsequence](https://github.com/sai4u-dev/dsa-mastery/tree/main/0392-is-subsequence/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/sai4u-dev/dsa-mastery/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sai4u-dev/dsa-mastery/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -398,6 +400,7 @@ Progress is tracked continuously as I solve and document new problems.
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/sai4u-dev/dsa-mastery/tree/main/0062-unique-paths/) | Medium |
 | [1201-ugly-number-iii](https://github.com/sai4u-dev/dsa-mastery/tree/main/1201-ugly-number-iii/) | Medium |
 ## Least Common Multiple
 | Problem Name | Difficulty |
