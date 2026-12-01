@@ -61,6 +61,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sai4u-dev/dsa-mastery/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sai4u-dev/dsa-mastery/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1720-decode-xored-array](https://github.com/sai4u-dev/dsa-mastery/tree/main/1720-decode-xored-array/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/sai4u-dev/dsa-mastery/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/sai4u-dev/dsa-mastery/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/sai4u-dev/dsa-mastery/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -135,6 +136,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1352-product-of-the-last-k-numbers](https://github.com/sai4u-dev/dsa-mastery/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/sai4u-dev/dsa-mastery/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sai4u-dev/dsa-mastery/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2409-count-days-spent-together](https://github.com/sai4u-dev/dsa-mastery/tree/master/2409-count-days-spent-together) |
 | [2413-smallest-even-multiple](https://github.com/sai4u-dev/dsa-mastery/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/sai4u-dev/dsa-mastery/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
@@ -333,6 +335,7 @@ Progress is tracked continuously as I solve and document new problems.
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/sai4u-dev/dsa-mastery/tree/main/0054-spiral-matrix/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sai4u-dev/dsa-mastery/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/3360-stone-removal-game/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/sai4u-dev/dsa-mastery/tree/main/3838-weighted-word-mapping/) | Easy |
@@ -359,6 +362,7 @@ Progress is tracked continuously as I solve and document new problems.
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sai4u-dev/dsa-mastery/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |
@@ -422,4 +426,8 @@ Progress is tracked continuously as I solve and document new problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/sai4u-dev/dsa-mastery/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 <!---LeetCode Topics End-->
