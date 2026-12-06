@@ -112,6 +112,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [2942-find-words-containing-character](https://github.com/sai4u-dev/dsa-mastery/tree/main/2942-find-words-containing-character/) | Easy |
 | [3093-longest-common-suffix-queries](https://github.com/sai4u-dev/dsa-mastery/tree/master/3093-longest-common-suffix-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sai4u-dev/dsa-mastery/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3498-reverse-degree-of-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/sai4u-dev/dsa-mastery/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sai4u-dev/dsa-mastery/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/sai4u-dev/dsa-mastery/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -350,6 +351,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/3360-stone-removal-game/) | Easy |
+| [3498-reverse-degree-of-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/sai4u-dev/dsa-mastery/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/sai4u-dev/dsa-mastery/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Ordered Set
