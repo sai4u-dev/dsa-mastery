@@ -143,6 +143,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2409-count-days-spent-together](https://github.com/sai4u-dev/dsa-mastery/tree/master/2409-count-days-spent-together) |
 | [2413-smallest-even-multiple](https://github.com/sai4u-dev/dsa-mastery/tree/main/2413-smallest-even-multiple/) | Easy |
+| [2544-alternating-digit-sum](https://github.com/sai4u-dev/dsa-mastery/tree/main/2544-alternating-digit-sum/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/sai4u-dev/dsa-mastery/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/sai4u-dev/dsa-mastery/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3360-stone-removal-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/3360-stone-removal-game/) | Easy |
