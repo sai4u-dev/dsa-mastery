@@ -51,6 +51,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sai4u-dev/dsa-mastery/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/sai4u-dev/dsa-mastery/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/sai4u-dev/dsa-mastery/tree/main/0268-missing-number/) | Easy |
+| [0435-non-overlapping-intervals](https://github.com/sai4u-dev/dsa-mastery/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sai4u-dev/dsa-mastery/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0706-design-hashmap](https://github.com/sai4u-dev/dsa-mastery/tree/main/0706-design-hashmap/) | Easy |
@@ -220,6 +221,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sai4u-dev/dsa-mastery/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0338-counting-bits](https://github.com/sai4u-dev/dsa-mastery/tree/main/0338-counting-bits/) | Easy |
 | [0392-is-subsequence](https://github.com/sai4u-dev/dsa-mastery/tree/main/0392-is-subsequence/) | Easy |
+| [0435-non-overlapping-intervals](https://github.com/sai4u-dev/dsa-mastery/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/sai4u-dev/dsa-mastery/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sai4u-dev/dsa-mastery/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sai4u-dev/dsa-mastery/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -301,6 +303,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0088-merge-sorted-array](https://github.com/sai4u-dev/dsa-mastery/tree/main/0088-merge-sorted-array/) | Easy |
 | [0242-valid-anagram](https://github.com/sai4u-dev/dsa-mastery/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/sai4u-dev/dsa-mastery/tree/main/0268-missing-number/) | Easy |
+| [0435-non-overlapping-intervals](https://github.com/sai4u-dev/dsa-mastery/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/sai4u-dev/dsa-mastery/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sai4u-dev/dsa-mastery/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -352,6 +355,7 @@ Progress is tracked continuously as I solve and document new problems.
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/sai4u-dev/dsa-mastery/tree/main/0011-container-with-most-water/) | Medium |
 | [0135-candy](https://github.com/sai4u-dev/dsa-mastery/tree/master/0135-candy) |
+| [0435-non-overlapping-intervals](https://github.com/sai4u-dev/dsa-mastery/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [1221-split-a-string-in-balanced-strings](https://github.com/sai4u-dev/dsa-mastery/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/sai4u-dev/dsa-mastery/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sai4u-dev/dsa-mastery/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
