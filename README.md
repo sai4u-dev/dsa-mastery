@@ -66,6 +66,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1720-decode-xored-array](https://github.com/sai4u-dev/dsa-mastery/tree/main/1720-decode-xored-array/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/sai4u-dev/dsa-mastery/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/sai4u-dev/dsa-mastery/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/sai4u-dev/dsa-mastery/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sai4u-dev/dsa-mastery/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/sai4u-dev/dsa-mastery/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -172,6 +173,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sai4u-dev/dsa-mastery/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/sai4u-dev/dsa-mastery/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sai4u-dev/dsa-mastery/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/sai4u-dev/dsa-mastery/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sai4u-dev/dsa-mastery/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sai4u-dev/dsa-mastery/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sai4u-dev/dsa-mastery/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -182,6 +184,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sai4u-dev/dsa-mastery/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/sai4u-dev/dsa-mastery/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sai4u-dev/dsa-mastery/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/sai4u-dev/dsa-mastery/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sai4u-dev/dsa-mastery/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -199,6 +202,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0054-spiral-matrix](https://github.com/sai4u-dev/dsa-mastery/tree/main/0054-spiral-matrix/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sai4u-dev/dsa-mastery/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sai4u-dev/dsa-mastery/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/sai4u-dev/dsa-mastery/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sai4u-dev/dsa-mastery/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sai4u-dev/dsa-mastery/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/sai4u-dev/dsa-mastery/tree/main/3665-twisted-mirror-path-count/) | Medium |
