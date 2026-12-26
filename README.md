@@ -142,6 +142,7 @@ Progress is tracked continuously as I solve and document new problems.
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/sai4u-dev/dsa-mastery/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/sai4u-dev/dsa-mastery/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/sai4u-dev/dsa-mastery/tree/main/0338-counting-bits/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/0672-bulb-switcher-ii/) | Medium |
@@ -156,6 +157,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [0048-rotate-image](https://github.com/sai4u-dev/dsa-mastery/tree/main/0048-rotate-image/) | Medium |
 | [0062-unique-paths](https://github.com/sai4u-dev/dsa-mastery/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/sai4u-dev/dsa-mastery/tree/main/0070-climbing-stairs/) | Easy |
+| [0231-power-of-two](https://github.com/sai4u-dev/dsa-mastery/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/sai4u-dev/dsa-mastery/tree/main/0268-missing-number/) | Easy |
 | [0319-bulb-switcher](https://github.com/sai4u-dev/dsa-mastery/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sai4u-dev/dsa-mastery/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -504,6 +506,7 @@ Progress is tracked continuously as I solve and document new problems.
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/sai4u-dev/dsa-mastery/tree/main/0231-power-of-two/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
