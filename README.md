@@ -93,6 +93,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sai4u-dev/dsa-mastery/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/sai4u-dev/dsa-mastery/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sai4u-dev/dsa-mastery/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/sai4u-dev/dsa-mastery/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sai4u-dev/dsa-mastery/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sai4u-dev/dsa-mastery/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3925-concatenate-array-with-reverse](https://github.com/sai4u-dev/dsa-mastery/tree/main/3925-concatenate-array-with-reverse/) | Easy |
@@ -297,6 +298,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sai4u-dev/dsa-mastery/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sai4u-dev/dsa-mastery/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3668-restore-finishing-order](https://github.com/sai4u-dev/dsa-mastery/tree/main/3668-restore-finishing-order/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/sai4u-dev/dsa-mastery/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/sai4u-dev/dsa-mastery/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3945-digit-frequency-score](https://github.com/sai4u-dev/dsa-mastery/tree/main/3945-digit-frequency-score/) | Easy |
 ## Two Pointers
@@ -330,6 +332,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [2747-count-zero-request-servers](https://github.com/sai4u-dev/dsa-mastery/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/sai4u-dev/dsa-mastery/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sai4u-dev/dsa-mastery/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/sai4u-dev/dsa-mastery/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -415,6 +418,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [3360-stone-removal-game](https://github.com/sai4u-dev/dsa-mastery/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/sai4u-dev/dsa-mastery/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/sai4u-dev/dsa-mastery/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/sai4u-dev/dsa-mastery/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
