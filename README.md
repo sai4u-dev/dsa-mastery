@@ -101,6 +101,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/sai4u-dev/dsa-mastery/tree/main/LeetCode/Medium/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sai4u-dev/dsa-mastery/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sai4u-dev/dsa-mastery/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sai4u-dev/dsa-mastery/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -458,6 +459,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1352-product-of-the-last-k-numbers](https://github.com/sai4u-dev/dsa-mastery/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sai4u-dev/dsa-mastery/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/sai4u-dev/dsa-mastery/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sai4u-dev/dsa-mastery/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
