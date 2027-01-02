@@ -120,6 +120,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1108-defanging-an-ip-address](https://github.com/sai4u-dev/dsa-mastery/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/sai4u-dev/dsa-mastery/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1221-split-a-string-in-balanced-strings](https://github.com/sai4u-dev/dsa-mastery/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/sai4u-dev/dsa-mastery/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sai4u-dev/dsa-mastery/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sai4u-dev/dsa-mastery/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -299,6 +300,7 @@ Progress is tracked continuously as I solve and document new problems.
 | [1202-smallest-string-with-swaps](https://github.com/sai4u-dev/dsa-mastery/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/sai4u-dev/dsa-mastery/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/sai4u-dev/dsa-mastery/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sai4u-dev/dsa-mastery/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/sai4u-dev/dsa-mastery/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/sai4u-dev/dsa-mastery/tree/main/2301-match-substring-after-replacement/) | Hard |
